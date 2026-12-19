@@ -1,3 +1,11 @@
+<div align="center">
+
+![Turbo-Kryin-Caption Hero Banner](./docs/images/hero-banner.jpg)
+
+> **High-speed agentic video captioning & scene intelligence pipeline built with Gemini, Gemma, and Python for the AMD Developer Hackathon.**
+
+</div>
+
 <!-- Banner -->
 <h1 align="center">Hi 👋, I'm Arth aka Narco</h1>
 
